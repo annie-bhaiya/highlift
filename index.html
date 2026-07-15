@@ -53,39 +53,39 @@
         }
 
         /* Ambient Film Grain Overlay for Texture */
-body::before {
-    content: "";
-    position: fixed;
-    top: 0; left: 0; width: 100vw; height: 100vh;
-    background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.025%22/%3E%3C/svg%3E');
-    pointer-events: none;
-    z-index: 9999; /* Sits on top of everything */
-}
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.025%22/%3E%3C/svg%3E');
+            pointer-events: none;
+            z-index: 9999; /* Sits on top of everything */
+        }
 
-/* Top Scroll Progress Bar */
-.scroll-progress-container {
-    position: fixed;
-    top: 0; left: 0; width: 100%; height: 3px;
-    background: transparent;
-    z-index: 1001;
-}
-.scroll-progress-bar {
-    height: 100%;
-    background: var(--color-secondary);
-    width: 0%;
-    transition: width 0.1s ease-out;
-}
+        /* Top Scroll Progress Bar */
+        .scroll-progress-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 3px;
+            background: transparent;
+            z-index: 1001;
+        }
+        .scroll-progress-bar {
+            height: 100%;
+            background: var(--color-secondary);
+            width: 0%;
+            transition: width 0.1s ease-out;
+        }
 
-/* Viewport Scale Reveal */
-.reveal-scale {
-    opacity: 0;
-    transform: translateY(50px) scale(0.95);
-    transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.reveal-scale.active {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-}
+        /* Viewport Scale Reveal */
+        .reveal-scale {
+            opacity: 0;
+            transform: translateY(50px) scale(0.95);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-scale.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
 
         /* Reusable Animation Utilities (Intersection Observer Triggered) */
         .reveal {
@@ -113,12 +113,11 @@ body::before {
         }
 
         header {
-    /* ... keep your existing position, padding, display rules ... */
-    background: rgba(255, 255, 255, 0.4);
-    backdrop-filter: blur(24px) saturate(180%);
-    -webkit-backdrop-filter: blur(24px) saturate(180%);
-    border-bottom: 1px solid rgba(12, 30, 54, 0.08);
-}
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border-bottom: 1px solid rgba(12, 30, 54, 0.08);
+        }
 
         .logo-container {
             display: flex;
@@ -276,11 +275,10 @@ body::before {
         }
 
         .card:hover {
-    border-color: var(--color-secondary);
-    transform: translateY(-8px);
-    /* Softer, more dispersed shadow */
-    box-shadow: 0 30px 60px rgba(12, 30, 54, 0.05), 0 10px 20px rgba(12, 30, 54, 0.02);
-}
+            border-color: var(--color-secondary);
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px rgba(12, 30, 54, 0.05), 0 10px 20px rgba(12, 30, 54, 0.02);
+        }
 
         .card-num {
             font-family: var(--font-mono);
@@ -490,6 +488,7 @@ body::before {
         .card:hover::before {
             height: 100%; /* Draws a line down the edge on hover */
         }
+        
         /* --- Featured Deployment (Projects) Section --- */
         .projects {
             padding: 120px 8%;
@@ -584,12 +583,12 @@ body::before {
             transition: var(--transition-smooth);
         }
         
-
         .project-visual:hover .project-url {
             color: var(--color-secondary);
             transform: scale(1.05);
             opacity: 1;
         }
+        
         /* --- Production Screenshot Styling --- */
         .project-screenshot {
             width: 100%;
@@ -703,6 +702,7 @@ body::before {
                 <h2>Projects</h2>
             </div>
             
+            <!-- Project 1: CollegeForYou -->
             <div class="project-showcase reveal-scale">
                 <a href="https://collegeforyou.in" target="_blank" style="text-decoration: none;">
                     <div class="project-visual">
@@ -711,7 +711,7 @@ body::before {
                             <span class="dot"></span>
                             <span class="dot"></span>
                         </div>
-<div class="visual-content">
+                        <div class="visual-content">
                             <img src="ss.jpeg" alt="CollegeForYou Live Deployment" class="project-screenshot">
                         </div>
                     </div>
@@ -728,6 +728,64 @@ body::before {
                     </div>
                     
                     <a href="https://collegeforyou.in" target="_blank" class="btn-secondary" style="padding-left:0;">View live <span>↗</span></a>
+                </div>
+            </div>
+
+            <!-- Project 2: Cafetakeover -->
+            <div class="project-showcase reveal-scale">
+                <a href="https://takeover.highliftpages.com" target="_blank" style="text-decoration: none;">
+                    <div class="project-visual">
+                        <div class="browser-chrome">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <div class="visual-content">
+                            <img src="ss1.jpeg" alt="Cafetakeover Live Deployment" class="project-screenshot">
+                        </div>
+                    </div>
+                </a>
+
+                <div class="project-data">
+                    <span class="hero-tag" style="margin-bottom: 0;">[ Live ]</span>
+                    <h3>Cafetakeover</h3>
+                    <p> It is an exclusive series of curated, immersive events and meetups designed to bring people together in unique ways.</p>
+                    
+                    <div class="project-metrics">
+                        <div class="p-metric"><span>Architecture</span>HTML</div>
+                        <div class="p-metric"><span>Status</span>Deployed</div>
+                    </div>
+                    
+                    <a href="https://takeover.highliftpages.com" target="_blank" class="btn-secondary" style="padding-left:0;">View live <span>↗</span></a>
+                </div>
+            </div>
+
+            <!-- Project 3: RD Footex -->
+            <div class="project-showcase reveal-scale">
+                <a href="https://rdfootex.highliftpages.com" target="_blank" style="text-decoration: none;">
+                    <div class="project-visual">
+                        <div class="browser-chrome">
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <div class="visual-content">
+                            <img src="ss2.jpeg" alt="RD Footex Live Deployment" class="project-screenshot">
+                        </div>
+                    </div>
+                </a>
+
+                <div class="project-data">
+                    <span class="hero-tag" style="margin-bottom: 0;">[ Live ]</span>
+                    <h3>RD Footex</h3>
+                    <p>Men's sport shoes manufacturer from Agra offering premium quality footwear and comfortable designs.</p>
+                    
+                    <div class="project-metrics">
+                        <div class="p-metric"><span>Architecture</span>HTML</div>
+                        <div class="p-metric"><span>Status</span>Deployed</div>
+                    </div>
+                    
+                    <a href="https://rdfootex.highliftpages.com" target="_blank" class="btn-secondary" style="padding-left:0;">View live <span>↗</span></a>
                 </div>
             </div>
         </section>
